@@ -7,7 +7,7 @@
 
 [![](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/plugin/denizen-utilities)
 [![](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/isnsest/denizen-utilities)
-[![](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/documentation/ghpages_vector.svg)](https://isnsest.github.io/denizen-utilities/)
+[![](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/documentation/ghpages_vector.svg)](https://energobro.github.io/denizen-utilities/)
 
 <br>
 
@@ -45,4 +45,4 @@ Each bridge loads automatically when its plugin is installed.
 - [LiteBans](https://www.spigotmc.org/resources/litebans.3715/)
 - [PacketEvents](https://modrinth.com/plugin/packetevents)
 
-**[Read the full documentation](https://isnsest.github.io/denizen-utilities/)**
+**[Read the full documentation](https://energobro.github.io/denizen-utilities/)**
